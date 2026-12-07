@@ -31,7 +31,7 @@ def post(key: str, url: str, payload: Dict, form: bool = False) -> Dict:
             url,
             headers=headers(key),
             data=payload,
-            timeout=30
+            timeout=120
         )
     # Endpoints that accept JSON (search)
     else:
@@ -39,7 +39,7 @@ def post(key: str, url: str, payload: Dict, form: bool = False) -> Dict:
             url,
             headers=headers(key),
             json=payload,
-            timeout=30
+            timeout=120
         )
 
     if response.status_code != 200:

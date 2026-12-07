@@ -42,7 +42,7 @@ class Download:
 
             # Step 2: Append connection options and fetch torrent file
             torrent_url = data + '&useHttps=true&type=ipv4'
-            response = requests.get(torrent_url, timeout=30)
+            response = requests.get(torrent_url, timeout=120)
 
             if response.status_code != 200:
                 logger.info(
